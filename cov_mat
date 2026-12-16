@@ -1,0 +1,14 @@
+import numpy as np
+
+# Input data
+X = np.array([
+    [2, 4],
+    [4, 6],
+    [6, 8]
+])
+
+# Calculate covariance matrix
+cov_matrix = np.cov(X, rowvar=False)
+
+print("Covariance Matrix:")
+print(cov_matrix)
