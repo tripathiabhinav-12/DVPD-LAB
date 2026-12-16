@@ -1,0 +1,30 @@
+BEGIN
+
+INPUT training dataset X and class labels Y
+
+IF all data points belong to the same class
+    RETURN that class
+END IF
+
+IF no features are left
+    RETURN majority class
+END IF
+
+Calculate Entropy of the dataset
+
+FOR each feature
+    Calculate Information Gain
+END FOR
+
+Select the feature with the highest Information Gain
+
+Create a decision node using the selected feature
+
+FOR each possible value of the selected feature
+    Create a subset of the dataset
+    Recursively build a subtree for that subset
+END FOR
+
+OUTPUT Decision Tree
+
+END
