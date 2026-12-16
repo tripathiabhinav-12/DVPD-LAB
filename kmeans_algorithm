@@ -1,0 +1,24 @@
+BEGIN
+
+INPUT dataset X
+INPUT number of clusters K
+
+Initialize K random centroids
+
+REPEAT
+
+    FOR each data point Xi in X
+        Calculate distance from Xi to all centroids
+        Assign Xi to the nearest centroid
+    END FOR
+
+    FOR each cluster
+        Calculate the mean of all data points
+        Update centroid
+    END FOR
+
+UNTIL centroids do not change
+
+OUTPUT final clusters
+
+END
